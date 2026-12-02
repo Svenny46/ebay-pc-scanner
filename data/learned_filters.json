@@ -9,6 +9,15 @@
         11,
         40
       ]
+    },
+    {
+      "phrase": "100-2w-0030-lr",
+      "reason": "NVLink bridge part number; bridges listed with this P/N were priced as an RTX 2080 Ti card.",
+      "added": "2026-12-02",
+      "from_issues": [
+        40,
+        41
+      ]
     }
   ]
 }
