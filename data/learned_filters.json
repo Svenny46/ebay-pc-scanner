@@ -18,6 +18,15 @@
         40,
         41
       ]
+    },
+    {
+      "phrase": "heatsink only",
+      "reason": "Cooler/heatsink-only listings were priced as the full working GPU they came from.",
+      "added": "2026-12-29",
+      "from_issues": [
+        34,
+        86
+      ]
     }
   ]
 }
